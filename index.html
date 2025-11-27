@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD 5IM8</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Asegúrate de que este archivo exista -->
+    		    <link rel="stylesheet" href="estilos.css" type="text/css">
+    	<script src="ui.js" defer></script>
+</head>
+<body>
+
+    <header class="header-crud">
+        <h1>CRUD 5IM8</h1>
+    </header>
+
+    <nav class="menu-crud">
+        <button type="button" onclick="cargarVista('presentacion.html')">Inicio</button>
+        <button type="button" onclick="cargarVista('registroProducto.html')">Registro de Productos</button>
+        <button type="button" onclick="cargarVista('listaProducto.jsp')">Lista de Productos</button>
+        <button type="button" onclick="cargarVista('eliminarProducto.jsp')">Eliminar Productos</button>
+        <button type="button" onclick="cargarVista('modificarProducto.html')">Modificar Productos</button>
+    </nav>
+
+    <main class="main-vistas">
+        <!-- Aquí se irán cargando todas las pantallas -->
+     <iframe id="visor" class="visor" src="presentacion.html" name="centro"></iframe>
+    </main>
+
+    <footer class="footer-crud">
+        Desarrollado por Delgado Cerros Rodrigo Daniel
+    </footer>
+
+    <script>
+        function cargarVista(url) {
+            const visor = document.getElementById('visor');
+            visor.src = url;
+            // opcional: subir al inicio cada vez que cambias de pantalla
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+
+</body>
+</html>
